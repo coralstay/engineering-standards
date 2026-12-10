@@ -8,7 +8,10 @@ created_date: '2026-12-10'
 updated_date: '2026-12-10'
 ---
 
-# PMBOK® Guide 8th Edition ⟷ `Backlog.md` · ADR · Agent OS 실무 매핑
+# PMBOK® Guide 8th Edition ⟷ `Backlog.md` · ADR · Agent OS 실무 매핑 (참고용)
+
+> [!IMPORTANT]
+> **이 문서는 참고용일 뿐입니다. 지원자(작성자)는 닐 포드(Neal Ford)와 마틴 파울러(Martin Fowler)의 아키텍처 정의를 따릅니다.**
 
 > **근거 원서**: `raw/PMBOK-8th.pdf` (*PMBOK® Guide 8th Edition*, `ANSI/PMI 99-001-2025`, 335쪽) — `Table 2-1`(p.84), `Section 4: Backlog`(p.170), `Table 4-1`(p.181), `Figure 4-5: RBS`(p.186), `Appendix X3`(p.273~278)
 

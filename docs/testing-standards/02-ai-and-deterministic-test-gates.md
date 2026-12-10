@@ -8,7 +8,10 @@ created_date: '2026-12-10'
 updated_date: '2026-12-10'
 ---
 
-# 결정론적 테스트 게이트 & AI/LLM 시스템 검증 기준
+# 결정론적 테스트 게이트 & AI/LLM 시스템 검증 참고서 (참고용)
+
+> [!IMPORTANT]
+> **이 문서는 참고용일 뿐입니다. 지원자(작성자)는 닐 포드(Neal Ford)와 마틴 파울러(Martin Fowler)의 아키텍처 정의를 따릅니다.**
 
 > **근거 원문**: `raw/istqb-ct-ai-v2.pdf` (`Ch 2, Ch 4, Ch 6`), `raw/istqb-ctfl-v4.pdf` (`Ch 3, Ch 4`), `raw/owasp-asvs-5.0.0.pdf` (`V1~V17`), `raw/swebok-v4.pdf` (`Ch 05 §3.4 Mutation · §7 Emerging Tech`), `ISO/IEC TR 29119-11:2020`, `IEEE Std 1012-2024`
 

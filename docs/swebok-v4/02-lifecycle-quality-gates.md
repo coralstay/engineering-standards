@@ -8,7 +8,10 @@ created_date: '2026-12-10'
 updated_date: '2026-12-10'
 ---
 
-# SWEBOK® Guide V4.0a 원서 기반 — 생명주기 품질 게이트
+# SWEBOK® Guide V4.0a 원서 기반 — 생명주기 품질 게이트 (참고용)
+
+> [!IMPORTANT]
+> **이 문서는 참고용일 뿐입니다. 지원자(작성자)는 닐 포드(Neal Ford)와 마틴 파울러(Martin Fowler)의 아키텍처 정의를 따릅니다.** (아래 게이트는 닐 포드의 진화적 아키텍처 **피트니스 함수(Fitness Functions)** 관점에서 프로젝트 맥락에 맞게 취사선택하는 참고 기준입니다.)
 
 > **근거 원서**: `raw/swebok-v4.pdf` (*SWEBOK® Guide V4.0a*, August 2026, 411쪽) — Chapters 01~13, Chapter 16 §9.6, Chapter 18 §4·§7·§9 및 Appendix B(`ISO/IEC/IEEE 12207:2017` 계열 표준)
 > **원칙**: SWEBOK V4.0a `Ch 16 §9.6`(p.16-27)은 AI/LLM을 소프트웨어 공학(`AI for SE`)에 투입할 때 **확률적·비결정적 거동(uncertain and stochastic behavior)** 의 한계를 명시합니다. 따라서 모든 생명주기 단계의 통과/차단 판정은 가능한 한 **무-LLM 결정론적 게이트**로 물리 고정합니다.

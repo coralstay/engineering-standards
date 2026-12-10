@@ -10,7 +10,13 @@ updated_date: '2026-12-10'
 
 # engineering-standards
 
-`coralstay` 워크스페이스 전역의 엔지니어링 판단·품질·테스트 기준이 되는 **3대 핵심 국제 표준·지식체계**(**`SWEBOK® Guide V4.0a`** · **`PMBOK® Guide 8th Edition`** · **`Software Testing` 국제 표준군**)를 실제 보유 원서·공식 무료 실러버스 PDF 5종에 직접 근거해 체계화하고 지속적으로 심화 관리하는 전용 기준 저장소입니다.
+> [!IMPORTANT]
+> **이 문서는 참고용(Reference)일 뿐입니다. 지원자(작성자)는 닐 포드(Neal Ford)와 마틴 파울러(Martin Fowler)의 아키텍처 정의를 따릅니다.**
+> - **마틴 파울러([Martin Fowler — Software Architecture Guide](https://martinfowler.com/architecture/) · [*Who Needs an Architect?*](https://martinfowler.com/ieeeSoftware/whoNeedsArchitect.pdf))**: 아키텍처는 *“바꾸기 어려운 중요한 결정들(the important stuff — decisions that are hard to change)”*이자 핵심 개발자 간 공유된 이해입니다.
+> - **닐 포드([*Fundamentals of Software Architecture*](https://fundamentalsofsoftwarearchitecture.com/) · *Software Architecture: The Hard Parts* · [*Building Evolutionary Architectures*](https://evolutionaryarchitecture.com/))**: 아키텍처는 **시스템 구조 · 아키텍처 특성 · 아키텍처 결정 · 설계 원칙**의 조합이며, **제1법칙(“소프트웨어 아키텍처의 모든 것은 트레이드오프다”)** · **제2법칙(“어떻게보다 왜가 더 중요하다”)** 및 **피트니스 함수(Fitness Functions)**로 검증합니다 *(보유 서재 `drive:059` · `drive:064` · `drive:055` · `drive:043`)*.
+> - 따라서 본 저장소의 `SWEBOK` · `PMBOK` · `ISO 29119` · `ISTQB` · `IEEE 1012` · `OWASP ASVS` 문서는 절대 규범이 아니라 **트레이드오프 분석과 누락 점검을 위한 참고 자료**일 뿐입니다.
+
+`coralstay` 워크스페이스 전역의 엔지니어링 판단·품질·테스트 참고 원천이 되는 **3대 핵심 국제 표준·지식체계**(**`SWEBOK® Guide V4.0a`** · **`PMBOK® Guide 8th Edition`** · **`Software Testing` 국제 표준군**)를 실제 보유 원서·공식 무료 실러버스 PDF 5종에 직접 근거해 체계화하고 지속적으로 심화 관리하는 전용 참고 저장소입니다.
 
 > **관련 자매 저장소 역할 분담**
 > - **[`requirements-engineering`](https://github.com/coralstay/requirements-engineering)** (`req-lint`): 요구사항 공학 (`ISO/IEC/IEEE 29148` · `EARS` · `RTM`) 및 정적 요구사항 린터

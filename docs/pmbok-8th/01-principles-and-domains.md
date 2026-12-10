@@ -8,7 +8,10 @@ created_date: '2026-12-10'
 updated_date: '2026-12-10'
 ---
 
-# PMBOK® Guide 8th Edition (`ANSI/PMI 99-001-2025`) — 원서 기반 원칙·도메인·40개 프로세스 기준서
+# PMBOK® Guide 8th Edition (`ANSI/PMI 99-001-2025`) — 원서 기반 원칙·도메인·40개 프로세스 참고서
+
+> [!IMPORTANT]
+> **이 문서는 참고용일 뿐입니다. 지원자(작성자)는 닐 포드(Neal Ford)와 마틴 파울러(Martin Fowler)의 아키텍처 정의를 따릅니다.** (`PMBOK 8th`의 40개 프로세스·도메인은 일률적 의무 절차가 아니라 의사결정과 트레이드오프 점검을 위한 참고 원천으로만 활용합니다.)
 
 > **근거 원서 (로컬 `raw/PMBOK-8th.pdf`, `.gitignore` 격리)**
 > - **서명**: *The Standard for Project Management and A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition*

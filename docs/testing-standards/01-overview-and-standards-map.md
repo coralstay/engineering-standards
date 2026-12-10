@@ -8,7 +8,10 @@ created_date: '2026-12-10'
 updated_date: '2026-12-10'
 ---
 
-# Software Testing 표준 기준서 — 국제 표준 · 실러버스 · 보안 검증 총괄표
+# Software Testing 표준 참고서 — 국제 표준 · 실러버스 · 보안 검증 총괄표
+
+> [!IMPORTANT]
+> **이 문서는 참고용일 뿐입니다. 지원자(작성자)는 닐 포드(Neal Ford)와 마틴 파울러(Martin Fowler)의 아키텍처 정의를 따릅니다.** (아래 테스트 표준들은 형식적 문서화 의무가 아니라 아키텍처 특성(`-ilities`)을 검증하는 **피트니스 함수(Fitness Functions)** 설계를 위한 참고 원천으로만 활용합니다.)
 
 > **근거 원문 (로컬 `raw/` — `.gitignore` 격리)**
 > - `raw/istqb-ctfl-v4.pdf`: **ISTQB® Certified Tester Foundation Level (CTFL) Syllabus v4.0.1** *(©2024 ISTQB, 78쪽, `SHA-256: 3b072f81db5c...`)*

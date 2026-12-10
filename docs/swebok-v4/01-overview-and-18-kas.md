@@ -8,7 +8,10 @@ created_date: '2026-12-10'
 updated_date: '2026-12-10'
 ---
 
-# SWEBOK® Guide V4.0a (IEEE Computer Society) — 원서 기반 18개 지식 영역 기준서
+# SWEBOK® Guide V4.0a (IEEE Computer Society) — 원서 기반 18개 지식 영역 참고서
+
+> [!IMPORTANT]
+> **이 문서는 참고용일 뿐입니다. 지원자(작성자)는 닐 포드(Neal Ford)와 마틴 파울러(Martin Fowler)의 아키텍처 정의를 따릅니다.** (`SWEBOK`의 18개 지식 영역은 교조적 절차가 아니라 트레이드오프 분석과 공학 영역 누락 점검을 위한 참고 색인으로만 활용합니다.)
 
 > **근거 원서 (로컬 `raw/swebok-v4.pdf`, `.gitignore` 격리)**
 > - **서명**: *Guide to the Software Engineering Body of Knowledge (SWEBOK® Guide) V4.0a*
