@@ -95,9 +95,4 @@ flowchart LR
 
 ## 5. 앞으로 할 일 (Roadmap — 3대 기준서 원서 심화)
 
-- [ ] **1. `SWEBOK® Guide V4.0a` 원서 챕터별 심화 문서화** (`raw/swebok-v4.pdf`, 411쪽)
-  - 핵심 KA(Ch 01 Requirements · Ch 02 Architecture · Ch 04 Construction · Ch 05 Testing · Ch 06 Operations · Ch 08 SCM · Ch 12 Quality · Ch 13 Security · Ch 16 §9.6 AI & SE) 정독 및 챕터별 실전 기준서·체크리스트 작성
-- [ ] **2. `PMBOK® Guide 8th Edition` 원서 도메인별 심화 문서화** (`raw/PMBOK-8th.pdf`, 335쪽)
-  - Part 1(가치 전달 시스템 · 6대 원칙 · 5대 Focus Areas) 및 Part 2(7개 성과 도메인 × 40개 프로세스 · 4단계 테일러링 · `Appendix X3` AI) 전수 정독 후 `Backlog.md` · ADR · Agent OS 거버넌스 기준 고도화
-- [ ] **3. `Software Testing` 표준 원문 기반 심화 기준서 및 검증 규칙 작성** (`raw/istqb-ctfl-v4.pdf` · `raw/istqb-ct-ai-v2.pdf` · `raw/owasp-asvs-5.0.0.pdf`)
-  - `ISO/IEC/IEEE 29119`(+ `TR 29119-11` AI) · `ISTQB CTFL v4.0.1` · `ISTQB CT-AI v2.0 GA`(Test Oracles · GenAI/LLM Red Teaming · Metamorphic/Drift/Back-to-Back Testing) · `IEEE Std 1012-2024` · `OWASP ASVS v5.0.0`(`V1~V17`) 정독 후 프로젝트별 테스트 기준서·자동 감사 규칙 확립
+중복 관리를 없애기 위해 3대 공학 표준(`SWEBOK V4.0a` · `PMBOK 8th` · `Software Testing`) 원서 심화 체크리스트는 워크스페이스 통합 할 일·분기점·한계 원장인 **[`github-gardenning/PROJECT_LIMITS_AND_IDEAS.md` §1](https://github.com/coralstay/github-gardenning/blob/main/PROJECT_LIMITS_AND_IDEAS.md#1-앞으로-할-일--3대-엔지니어링-표준-원서-심화-engineering-standards)** 한 곳에서 단일 정본(SSOT)으로 관리합니다.
