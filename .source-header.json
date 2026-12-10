@@ -1,0 +1,4 @@
+{
+  "include": ["docs/**", "templates/**", "README.md"],
+  "exclude": ["raw/**", "backlog/**"]
+}
