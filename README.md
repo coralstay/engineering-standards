@@ -95,4 +95,4 @@ flowchart LR
 
 ## 5. 앞으로 할 일 (Roadmap — 3대 기준서 원서 심화)
 
-중복 관리를 없애기 위해 3대 공학 표준(`SWEBOK V4.0a` · `PMBOK 8th` · `Software Testing`) 원서 심화 체크리스트는 워크스페이스 통합 할 일·분기점·한계 원장인 **[`github-gardenning/PROJECT_LIMITS_AND_IDEAS.md` §1](https://github.com/coralstay/github-gardenning/blob/main/PROJECT_LIMITS_AND_IDEAS.md#1-앞으로-할-일--3대-엔지니어링-표준-원서-심화-engineering-standards)** 한 곳에서 단일 정본(SSOT)으로 관리합니다.
+중복 관리를 없애기 위해 3대 공학 표준(`SWEBOK V4.0a` · `PMBOK 8th` · `Software Testing`) 원서 심화 체크리스트는 워크스페이스 통합 할 일·분기점·한계 원장인 **[`github-gardenning/PROJECT_LIMITS_AND_IDEAS.md` §1.1](https://github.com/coralstay/github-gardenning/blob/main/PROJECT_LIMITS_AND_IDEAS.md#11-전역-횡단--저빈도---3대-공학-표준-원서-심화)** 한 곳에서 단일 정본(SSOT)으로 관리합니다.
