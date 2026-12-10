@@ -29,7 +29,7 @@ updated_date: '2026-12-10'
 
 ---
 
-## 2. 7개 성과 도메인 ⟷ 워크스페이스 도구·원장 1:1 매핑
+## 2. 7개 성과 도메인 ⟷ 워크스페이스 도구·Record 1:1 매핑
 
 | 성과 도메인 (`Part 2 §2`) | 원서 `Check Results` 지향 가치 (`Table 2-5~2-11`) | `coralstay` 구체 구현 수단 |
 | :--- | :--- | :--- |
@@ -37,7 +37,7 @@ updated_date: '2026-12-10'
 | **2.2 Scope** | 명시적 범위 경계와 제외 항목(`Project exclusions`, p.180)으로 `scope creep` 차단 | `requirements-engineering` (`req-lint` · `SRS` · `RTM`), `Backlog.md` 태스크 인수 기준(AC), `Table 4-1` Scope Statement |
 | **2.3 Schedule** | 작업 의존성과 인도 리듬(Cadence)이 투명하게 정렬됨 | `work-order` 위상 정렬 DAG, `Backlog.md` 마일스톤·의존성 필드 |
 | **2.4 Finance** | 예산 기준선(`BAC`)과 지출이 사전 승인 상한 내에 통제됨 | `agent-orchestrator` 태스크당 `$1` 하드 상한, `react-next-spring-...` 월 `$30` Spot 비용 게이트 (`cost-guard.sh`) |
-| **2.5 Stakeholders** | 이해관계자 기대·피드백·소통 채널이 투명하게 유지됨 | GitHub 프로필 대문(`coralstay`), `central-docs` 공개 원장, `ask_question` 명세 확인 절차 |
+| **2.5 Stakeholders** | 이해관계자 기대·피드백·소통 채널이 투명하게 유지됨 | GitHub 프로필 대문(`coralstay`), `central-docs` 공개 Record, `ask_question` 명세 확인 절차 |
 | **2.6 Resources** | 실행 환경·도구·권한·에이전트 자원 배분이 재현 가능함 | `dev-toolchain`(`.tool-versions` · `@oss` 48종), `bin/` 57종 허브, 격리 `git worktree` 자원 회수 |
 | **2.7 Risk** | 위협·기회를 `RBS` 4분류(`Figure 4-5`, p.186)로 조기 식별·대응 | **Technical**(eBPF 실측·변이 테스트), **Management**(문맥 오염 `kill -9` 회수), **Commercial**(오프라인 번들·무료 로컬 우선), **External**(저작권 `raw/` 격리·`gitleaks`·`trivy`) |
 

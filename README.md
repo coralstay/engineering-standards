@@ -20,7 +20,7 @@ updated_date: '2026-12-10'
 
 > **관련 자매 저장소 역할 분담**
 > - **[`requirements-engineering`](https://github.com/coralstay/requirements-engineering)** (`req-lint`): 요구사항 공학 (`ISO/IEC/IEEE 29148` · `EARS` · `RTM`) 및 정적 요구사항 린터
-> - **[`engineering-standards`](https://github.com/coralstay/engineering-standards)** *(이 저장소)*: **SWEBOK V4.0a · PMBOK 8th · Software Testing 3대 공학 표준 원서·기준서 전용 원장**
+> - **[`engineering-standards`](https://github.com/coralstay/engineering-standards)** *(이 저장소)*: **SWEBOK V4.0a · PMBOK 8th · Software Testing 3대 공학 표준 원서·기준서 전용 Record**
 > - **[`engineering-baselines`](https://github.com/coralstay/engineering-baselines)** (`cli-audit`): CLI 표준 10선 · Agent-Ergonomic CLI 규격 및 블랙박스 CLI 계약 감사 도구
 
 ---
@@ -32,7 +32,7 @@ updated_date: '2026-12-10'
 | **1. 왜 필요한가 (`Why`)** | 소프트웨어 공학(`SWEBOK`), 프로젝트 거버넌스(`PMBOK`), 소프트웨어 테스팅(`ISO 29119` · `ISTQB` · `IEEE 1012` · `OWASP ASVS`)은 모든 하위 저장소와 에이전트 파이프라인의 최상위 판단 기준입니다. 실행 도구 저장소와 분리해 **원서 기반 표준 기준서 전용 저장소**로 독립 관리해야 버전 갱신·챕터별 심화·교차 참조가 깔끔하게 누적됩니다. |
 | **2. 어떻게 동작하는가 (`How`)** | ① **로컬 원서 레이어 (`raw/`, `.gitignore` 격리)**: 5종 원서·공식 PDF(`swebok-v4.pdf`, `PMBOK-8th.pdf`, `istqb-ctfl-v4.pdf`, `istqb-ct-ai-v2.pdf`, `owasp-asvs-5.0.0.pdf`)를 로컬에 두고 `pdftotext` 및 `doctree ocr`(Apple Vision)로 실제 판권·목차·장절·표·프로세스를 직접 추출·대조합니다.<br>② **공개 기준서·템플릿 레이어 (`docs/`, `templates/`)**: 원서 저작물을 복제하지 않고 정확한 판본·장절·표 색인에 근거한 독자 기준서와 실무 템플릿(PMBOK 8th `Table 4-1` 헌장, `ISO 29119 / ISTQB / ASVS` 경량 테스트 계획서)을 Git으로 관리합니다. |
 | **3. 무엇으로 확인하는가 (`Verify`)** | • 로컬 `raw/` 5종 PDF `SHA-256` 무결성 검증 및 `git ls-files` PDF 추적 `0건` 확인<br>• `source-header lint --strict .` 전 파일 머리말 규약 `0건` 위반<br>• 전 문서 상대 링크 유효성 및 공식 참조 URL 라이브 HTTP 검증(`BROKEN=0`) |
-| **4. 적용 경계 및 한계 (`Limit`)** | • **저작권 엄수**: 유료 원서(`PMBOK 8th`, `SWEBOK V4.0a`) 및 공식 PDF(`ISTQB`, `ASVS`) 파일 자체는 `.gitignore`로 영구 제외(`raw/`, `*.pdf`, `*.epub`)해 공개 GitHub로 절대 업로드하지 않습니다.<br>• **도구 분리**: 실행 가능한 CLI 검증기(`req-lint`, `cli-audit`)는 각 전담 도구 저장소(`requirements-engineering`, `engineering-baselines`)에서 유지하고, 이 저장소는 순수 표준 원장·템플릿에 집중합니다. |
+| **4. 적용 경계 및 한계 (`Limit`)** | • **저작권 엄수**: 유료 원서(`PMBOK 8th`, `SWEBOK V4.0a`) 및 공식 PDF(`ISTQB`, `ASVS`) 파일 자체는 `.gitignore`로 영구 제외(`raw/`, `*.pdf`, `*.epub`)해 공개 GitHub로 절대 업로드하지 않습니다.<br>• **도구 분리**: 실행 가능한 CLI 검증기(`req-lint`, `cli-audit`)는 각 전담 도구 저장소(`requirements-engineering`, `engineering-baselines`)에서 유지하고, 이 저장소는 순수 표준 Record·템플릿에 집중합니다. |
 
 ---
 
@@ -58,7 +58,7 @@ flowchart LR
         R3["istqb-ctfl-v4.pdf (78p)\nistqb-ct-ai-v2.pdf (93p)\nowasp-asvs-5.0.0.pdf (120p)"]
     end
 
-    subgraph Docs["engineering-standards (Git 공개 원장)"]
+    subgraph Docs["engineering-standards (Git 공개 Record)"]
         D1["docs/swebok-v4/\n18 KA · Appendix B 표준\n6단계 생명주기 품질 게이트"]
         D2["docs/pmbok-8th/\n6 원칙 · Table 2-1 (40 프로세스)\nBacklog·ADR·Appendix X3 AI"]
         D3["docs/testing-standards/\nISO 29119 · ISTQB v4.0.1/CT-AI v2.0\nIEEE 1012-2024 · OWASP ASVS v5.0"]
@@ -95,4 +95,4 @@ flowchart LR
 
 ## 5. 앞으로 할 일 (Roadmap — 3대 기준서 원서 심화)
 
-중복 관리를 없애기 위해 3대 공학 표준(`SWEBOK V4.0a` · `PMBOK 8th` · `Software Testing`) 원서 심화 체크리스트는 워크스페이스 통합 할 일·분기점·한계 원장인 **[`github-gardenning/PROJECT_LIMITS_AND_IDEAS.md` §1.1](https://github.com/coralstay/github-gardenning/blob/main/PROJECT_LIMITS_AND_IDEAS.md#11-전역-횡단--저빈도---3대-공학-표준-원서-심화)** 한 곳에서 단일 정본(SSOT)으로 관리합니다.
+중복 관리를 없애기 위해 3대 공학 표준(`SWEBOK V4.0a` · `PMBOK 8th` · `Software Testing`) 원서 심화 체크리스트는 워크스페이스 통합 할 일·분기점·한계 Record인 **[`github-gardenning/PROJECT_LIMITS_AND_IDEAS.md` §1.1](https://github.com/coralstay/github-gardenning/blob/main/PROJECT_LIMITS_AND_IDEAS.md#11-전역-횡단--저빈도---3대-공학-표준-원서-심화)** 한 곳에서 단일 정본(SSOT)으로 관리합니다.
