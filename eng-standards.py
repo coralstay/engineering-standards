@@ -107,10 +107,13 @@ def _discover_documents(repo_root: Path, kind: str) -> list[dict[str, Any]]:
         if not folder.is_dir():
             continue
         for file_path in sorted(folder.rglob("*.md")):
-            if file_path.name.endswith(".bak"):
+            if file_path.name.endswith(".bak") or not file_path.is_file():
                 continue
             relative = str(file_path.relative_to(repo_root))
-            text = file_path.read_text(encoding="utf-8", errors="replace")
+            try:
+                text = file_path.read_text(encoding="utf-8", errors="replace")
+            except OSError:
+                continue
             metadata, headings = _parse_frontmatter_and_headings(text)
             domain = file_path.parent.name if doc_kind == "doc" else "templates"
             records.append({
@@ -198,9 +201,13 @@ def _run_search(repo_root: Path, keyword: str, output_format: str) -> int:
     hits: list[dict[str, Any]] = []
     for item in _discover_documents(repo_root, "all"):
         file_path = Path(item["path"])
+        try:
+            content = file_path.read_text(encoding="utf-8", errors="replace")
+        except OSError:
+            continue
         matched_lines = [
             (line_number, raw_line.strip())
-            for line_number, raw_line in enumerate(file_path.read_text(encoding="utf-8", errors="replace").splitlines(), start=1)
+            for line_number, raw_line in enumerate(content.splitlines(), start=1)
             if needle in raw_line.lower()
         ]
         if matched_lines:
@@ -230,7 +237,10 @@ def _check_readme_links(repo_root: Path) -> list[dict[str, Any]]:
     if not readme_path.is_file():
         return [{"code": "MISSING_README", "severity": "FAIL", "path": str(readme_path), "message": "README.md is missing"}]
     findings: list[dict[str, Any]] = []
-    readme_text = readme_path.read_text(encoding="utf-8", errors="replace")
+    try:
+        readme_text = readme_path.read_text(encoding="utf-8", errors="replace")
+    except OSError as read_error:
+        return [{"code": "UNREADABLE_README", "severity": "FAIL", "path": str(readme_path), "message": f"Cannot read README.md: {read_error}"}]
     for raw_target in _LINK_PATTERN.findall(readme_text):
         if raw_target.startswith(("http://", "https://", "mailto:")):
             continue
