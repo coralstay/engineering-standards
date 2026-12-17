@@ -24,8 +24,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
-import signal
 import sys
 from collections.abc import Sequence
 from pathlib import Path
@@ -132,7 +132,7 @@ def _emit_envelope(command: str, verdict: str, summary: dict[str, Any], items: l
     if output_format == "ndjson":
         for item in items:
             record = {"schema_version": SCHEMA_VERSION, "tool": "eng-standards", "command": command, "verdict": verdict, **item}
-            print(json.dumps(record, ensure_ascii=False))
+            print(json.dumps(record, ensure_ascii=False), flush=True)
         return
     payload = {
         "schema_version": SCHEMA_VERSION,
@@ -318,25 +318,42 @@ def _dispatch_command(parsed: argparse.Namespace, repo_root: Path, output_format
     return _run_verify(repo_root, parsed.strict, output_format)
 
 
+def _silence_broken_pipe_stdout() -> None:
+    try:
+        devnull_fd = os.open(os.devnull, os.O_WRONLY)
+        try:
+            os.dup2(devnull_fd, sys.stdout.fileno())
+        finally:
+            os.close(devnull_fd)
+    except (OSError, ValueError, AttributeError):
+        pass
+
+
 def main(argv: Sequence[str] | None = None) -> int:
-    """Execute eng-standards with clean SIGPIPE/SIGINT handling and POSIX exit codes."""
-    if hasattr(signal, "SIGPIPE"):
-        signal.signal(signal.SIGPIPE, signal.SIG_DFL)
+    """Execute eng-standards with clean SIGPIPE(141)/SIGINT(130) handling and POSIX exit codes."""
     parser = build_parser()
     try:
         parsed = parser.parse_args(argv)
+        if parsed.show_help:
+            print(_HELP_TEXT.rstrip())
+            sys.stdout.flush()
+            return 0
+        if not parsed.subcommand:
+            parser.error("Provide a subcommand: list, show, search, or verify (try --help)")
+        output_format = "json" if parsed.json_flag else parsed.output_format
+        repo_root = (parsed.root or DEFAULT_REPO_ROOT).expanduser().resolve()
+        exit_code = _dispatch_command(parsed, repo_root, output_format)
+        sys.stdout.flush()
+        return exit_code
     except SystemExit as exit_signal:
+        try:
+            sys.stdout.flush()
+        except BrokenPipeError:
+            _silence_broken_pipe_stdout()
+            return 141
         return exit_signal.code if isinstance(exit_signal.code, int) else 2
-    if parsed.show_help:
-        print(_HELP_TEXT.rstrip())
-        return 0
-    if not parsed.subcommand:
-        parser.error("Provide a subcommand: list, show, search, or verify (try --help)")
-    output_format = "json" if parsed.json_flag else parsed.output_format
-    repo_root = (parsed.root or DEFAULT_REPO_ROOT).expanduser().resolve()
-    try:
-        return _dispatch_command(parsed, repo_root, output_format)
     except BrokenPipeError:
+        _silence_broken_pipe_stdout()
         return 141
     except KeyboardInterrupt:
         return 130
