@@ -1,6 +1,7 @@
 {
   "include": [
     "docs/**",
+    "references/**",
     "templates/**",
     "README.md"
   ],
