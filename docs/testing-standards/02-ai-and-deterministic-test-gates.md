@@ -5,7 +5,7 @@ authors: [coralstay]
 license: AGPL-3.0-only
 status: draft
 created_date: '2026-12-10'
-updated_date: '2026-12-10'
+updated_date: '2026-12-19'
 ---
 
 # 결정론적 테스트 게이트 & AI/LLM 시스템 검증 참고서 (참고용)
@@ -27,9 +27,9 @@ updated_date: '2026-12-10'
 
 ---
 
-## 2. `IEEE Std 1012-2024` 무결성 등급(`Integrity Level`) 기반 검증 강도 차등화
+## 2. `IEEE Std 1012-2024` 4단계 무결성 등급(`Integrity Level 1~4`)의 사내 3단계 검증 강도 축약 매핑
 
-모든 저장소에 동일한 무거운 프로세스를 강제하지 않고, 장애 영향도에 따라 3단계 검증 강도를 적용합니다.
+국제 표준 `IEEE Std 1012-2024`는 시스템 무결성 등급을 **4단계(Integrity Level 1~4)**로 규정합니다. 본 워크스페이스에서는 모든 저장소에 동일한 무거운 프로세스를 강제하지 않고, 4단계 표준 체계를 운영 단위 **3단계 검증 강도(Tier 1~3: Level 1→Tier 1, Level 2→Tier 2, Level 3~4→Tier 3)**로 축약 매핑해 적용합니다.
 
 | 등급 | 대상 저장소 / 컴포넌트 예시 | 필수 통과 게이트 |
 | :--- | :--- | :--- |

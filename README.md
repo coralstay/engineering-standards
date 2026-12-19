@@ -5,7 +5,7 @@ authors: [coralstay]
 license: AGPL-3.0-only
 status: draft
 created_date: '2026-12-10'
-updated_date: '2026-12-10'
+updated_date: '2026-12-19'
 ---
 
 # engineering-standards
@@ -88,7 +88,7 @@ flowchart LR
 ### 4.3 Software Testing 국제 표준군
 - **공식 출처**: [ISO/IEC/IEEE 29119 포털](https://softwaretestingstandard.org/) · [ISTQB CTFL v4.0](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/) · [ISTQB CT-AI v2.0](https://istqb.org/certifications/certified-tester-ai-testing-ct-ai/) · [IEEE Std 1012-2024](https://standards.ieee.org/ieee/1012/7324/) · [OWASP ASVS v5.0](https://asvs.dev/)
 - [docs/testing-standards/01-overview-and-standards-map.md](docs/testing-standards/01-overview-and-standards-map.md) — 4대 테스트 표준 체계 및 로컬 확보 3종 PDF(`CTFL v4.0.1` · `CT-AI v2.0 GA` · `ASVS v5.0.0`) 목차·`freeride` 보유 테스트 서적 5권 연계
-- [docs/testing-standards/02-ai-and-deterministic-test-gates.md](docs/testing-standards/02-ai-and-deterministic-test-gates.md) — 결정론적 코드 vs AI/LLM 컴포넌트 검증 경계 · `IEEE 1012-2024` 3단계 무결성 등급 · False Green 차단 4대 불변식
+- [docs/testing-standards/02-ai-and-deterministic-test-gates.md](docs/testing-standards/02-ai-and-deterministic-test-gates.md) — 결정론적 코드 vs AI/LLM 컴포넌트 검증 경계 · `IEEE 1012-2024` 4단계 무결성 등급(Level 1~4 -> 사내 3단계 Tier 축약 매핑) · False Green 차단 4대 불변식
 - [templates/test-plan-29119-istqb-template.md](templates/test-plan-29119-istqb-template.md) — `ISO 29119-3` · `ISTQB v4.0.1 / CT-AI v2.0` · `ASVS v5.0` 경량 테스트 계획서 템플릿
 
 ---
