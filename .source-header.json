@@ -1,4 +1,16 @@
 {
-  "include": ["docs/**", "templates/**", "README.md"],
-  "exclude": ["raw/**", "backlog/**"]
+  "include": [
+    "docs/**",
+    "templates/**",
+    "README.md"
+  ],
+  "exclude": [
+    "raw/**",
+    "backlog/**",
+    "docs/docsync/facts.v1.json",
+    "docs/docsync/evidence.v1.json",
+    "docs/.legacy/**",
+    "**/.legacy/**",
+    "**/*.legacy"
+  ]
 }
